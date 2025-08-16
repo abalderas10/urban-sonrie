@@ -195,11 +195,11 @@ export default function OdontopediatriaClient() {
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
             {services.map((service, index) => {
               const IconComponent = service.icon;
-              const colorClasses = {
+              const colorClasses: Record<string, string> = {
                 teal: 'bg-teal-100 text-teal-600 group-hover:bg-teal-200',
                 blue: 'bg-blue-100 text-blue-600 group-hover:bg-blue-200'
               };
-              const buttonClasses = {
+              const buttonClasses: Record<string, string> = {
                 teal: 'bg-teal-600 hover:bg-teal-700',
                 blue: 'bg-blue-600 hover:bg-blue-700'
               };

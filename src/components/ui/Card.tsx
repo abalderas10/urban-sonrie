@@ -135,7 +135,7 @@ export function TestimonialCard({
         ))}
       </div>
       
-      <p className="text-gray-700 leading-relaxed italic">"{content}"</p>
+      <p className="text-gray-700 leading-relaxed italic">&ldquo;{content}&rdquo;</p>
     </Card>
   );
 }

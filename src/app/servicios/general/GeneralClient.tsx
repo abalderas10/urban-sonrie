@@ -152,13 +152,13 @@ export default function GeneralClient() {
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
             {services.map((service, index) => {
               const IconComponent = service.icon;
-              const colorClasses = {
+              const colorClasses: Record<string, string> = {
                 blue: 'bg-blue-100 text-blue-600 group-hover:bg-blue-200',
                 green: 'bg-green-100 text-green-600 group-hover:bg-green-200',
                 red: 'bg-red-100 text-red-600 group-hover:bg-red-200',
                 teal: 'bg-teal-100 text-teal-600 group-hover:bg-teal-200'
               };
-              const buttonClasses = {
+              const buttonClasses: Record<string, string> = {
                 blue: 'bg-blue-600 hover:bg-blue-700',
                 green: 'bg-green-600 hover:bg-green-700',
                 red: 'bg-red-600 hover:bg-red-700',
@@ -275,7 +275,7 @@ export default function GeneralClient() {
           <div className="max-w-4xl mx-auto">
             <div className="grid md:grid-cols-2 gap-6">
               {emergencies.map((emergency, index) => {
-                const urgencyColors = {
+                const urgencyColors: Record<string, string> = {
                   Alta: 'bg-red-100 text-red-800 border-red-200',
                   Media: 'bg-yellow-100 text-yellow-800 border-yellow-200'
                 };

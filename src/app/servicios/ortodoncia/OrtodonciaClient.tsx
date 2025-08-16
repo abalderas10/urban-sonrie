@@ -133,12 +133,12 @@ export default function OrtodonciaClient() {
           <div className="grid md:grid-cols-3 gap-8">
             {treatments.map((treatment, index) => {
               const IconComponent = treatment.icon;
-              const colorClasses = {
+              const colorClasses: Record<string, string> = {
                 blue: 'bg-blue-100 text-blue-600 group-hover:bg-blue-200',
                 teal: 'bg-teal-100 text-teal-600 group-hover:bg-teal-200',
                 green: 'bg-green-100 text-green-600 group-hover:bg-green-200'
               };
-              const buttonClasses = {
+              const buttonClasses: Record<string, string> = {
                 blue: 'bg-blue-600 hover:bg-blue-700',
                 teal: 'bg-teal-600 hover:bg-teal-700',
                 green: 'bg-green-600 hover:bg-green-700'

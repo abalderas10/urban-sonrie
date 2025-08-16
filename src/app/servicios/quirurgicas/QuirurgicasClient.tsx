@@ -161,13 +161,13 @@ export default function QuirurgicasClient() {
           <div className="grid md:grid-cols-2 gap-8">
             {procedures.map((procedure, index) => {
               const IconComponent = procedure.icon;
-              const colorClasses = {
+              const colorClasses: Record<string, string> = {
                 red: 'bg-red-100 text-red-600 group-hover:bg-red-200',
                 pink: 'bg-pink-100 text-pink-600 group-hover:bg-pink-200',
                 blue: 'bg-blue-100 text-blue-600 group-hover:bg-blue-200',
                 green: 'bg-green-100 text-green-600 group-hover:bg-green-200'
               };
-              const buttonClasses = {
+              const buttonClasses: Record<string, string> = {
                 red: 'bg-red-600 hover:bg-red-700',
                 pink: 'bg-pink-600 hover:bg-pink-700',
                 blue: 'bg-blue-600 hover:bg-blue-700',

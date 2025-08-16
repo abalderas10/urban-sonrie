@@ -46,12 +46,15 @@ export function Input({
         </label>
       )}
       
-      <motion.input
-        className={inputClasses}
+      <motion.div
         whileFocus={{ scale: 1.01 }}
         transition={{ duration: 0.2 }}
-        {...props}
-      />
+      >
+        <input
+          className={inputClasses}
+          {...props}
+        />
+      </motion.div>
       
       {error && (
         <motion.p
@@ -102,12 +105,15 @@ export function Textarea({
         </label>
       )}
       
-      <motion.textarea
-        className={textareaClasses}
+      <motion.div
         whileFocus={{ scale: 1.01 }}
         transition={{ duration: 0.2 }}
-        {...props}
-      />
+      >
+        <textarea
+          className={textareaClasses}
+          {...props}
+        />
+      </motion.div>
       
       {error && (
         <motion.p
@@ -159,23 +165,26 @@ export function Select({
         </label>
       )}
       
-      <motion.select
-        className={selectClasses}
+      <motion.div
         whileFocus={{ scale: 1.01 }}
         transition={{ duration: 0.2 }}
-        {...props}
       >
-        {placeholder && (
-          <option value="" disabled>
-            {placeholder}
-          </option>
-        )}
-        {options.map((option) => (
-          <option key={option.value} value={option.value}>
-            {option.label}
-          </option>
-        ))}
-      </motion.select>
+        <select
+          className={selectClasses}
+          {...props}
+        >
+          {placeholder && (
+            <option value="" disabled>
+              {placeholder}
+            </option>
+          )}
+          {options.map((option) => (
+            <option key={option.value} value={option.value}>
+              {option.label}
+            </option>
+          ))}
+        </select>
+      </motion.div>
       
       {error && (
         <motion.p
@@ -210,12 +219,15 @@ export function Checkbox({
   return (
     <div className="w-full">
       <div className="flex items-start">
-        <motion.input
-          type="checkbox"
-          className={`mt-1 h-4 w-4 text-blue-600 border-gray-300 rounded focus:ring-blue-500 ${className}`}
+        <motion.div
           whileTap={{ scale: 0.95 }}
-          {...props}
-        />
+        >
+          <input
+            type="checkbox"
+            className={`mt-1 h-4 w-4 text-blue-600 border-gray-300 rounded focus:ring-blue-500 ${className}`}
+            {...props}
+          />
+        </motion.div>
         <label className="ml-3 text-sm text-gray-700 cursor-pointer">
           {label}
           {props.required && <span className="text-red-500 ml-1">*</span>}
